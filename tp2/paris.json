@@ -1,0 +1,7 @@
+{
+    "functionName": "EsgiAlM2AGodardTp2Paris",
+    "role": "arn:aws:iam::815270442346:role/EsgiAlM2AGodardTp2Paris",
+    "bucket_name": "esgi-al-m2-agodard-tp2-paris",
+    "file_name": "source_code_paris.zip",
+    "region": "eu-west-3"
+}

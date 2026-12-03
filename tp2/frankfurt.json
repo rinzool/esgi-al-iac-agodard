@@ -1,0 +1,7 @@
+{
+    "functionName": "EsgiAlM2AGodardTp2Frankfurt",
+    "role": "arn:aws:iam::815270442346:role/EsgiAlM2AGodardTp2Frankfurt",
+    "bucket_name": "esgi-al-m2-agodard-tp2-frankfurt",
+    "file_name": "source_code_frankfurt.zip",
+    "region": "eu-central-1"
+}
