@@ -1,1 +1,3 @@
-Q4: ...
+Q4: Je n'ai pas eu d'erreur car j'ai géré le cas ou le bucket existe en amont,
+cependant j'ai effectué quelques recherches et j'ai vu qu'il était possible d'utiliser la fonction list_buckets() de boto3,
+qui nous donne la liste des buckets, à partir de laquelle on pourrait chercher si le bucket existe.
