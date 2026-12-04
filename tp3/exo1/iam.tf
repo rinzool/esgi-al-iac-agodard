@@ -15,8 +15,8 @@ resource "aws_iam_role" "EsgiAlM2LambdaAGodardTp3Exo1" {
   })
 
   tags = {
-    school = "esgi"
+    school    = "esgi"
     promotion = "al-m2"
-    user = "AGodard"
+    user      = "AGodard"
   }
 }
